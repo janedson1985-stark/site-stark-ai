@@ -68,7 +68,7 @@
             background: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.16) 0%, rgba(7, 9, 15, 0) 68%);
         }
 
-        .shorts-frame-glow {
+        .video-frame-glow {
             box-shadow: 0 0 45px -8px rgba(0, 230, 118, 0.32), 0 0 25px -10px rgba(245, 158, 11, 0.25);
         }
 
@@ -101,7 +101,7 @@
         </p>
     </div>
 
-    <!-- 2. HERO SECTION & VERTICAL SHORTS VIDEO PLAYER (9:16) -->
+    <!-- 2. HERO SECTION & HORIZONTAL VIDEO PLAYER (16:9) -->
     <header class="relative hero-glow pt-10 pb-16 sm:pt-14 sm:pb-24 px-4 sm:px-6 lg:px-8 border-b border-slate-800/70">
         <div class="max-w-5xl mx-auto text-center">
             
@@ -121,11 +121,11 @@
                 A <strong class="text-white">Stark AI</strong> responde seus clientes no piloto automático em texto e áudio com voz humana natural, lê fotos, dispara catálogos em PDF e prepara suas vendas — <span class="text-emerald-400 font-medium">sem você perder nenhum cliente por demora no atendimento.</span>
             </p>
 
-            <!-- Vertical Video Player Container (9:16 Smartphone Frame) -->
-            <div class="max-w-[360px] sm:max-w-[380px] mx-auto mb-9">
-                <div class="bg-cardDark border-2 border-emerald-500/40 rounded-[2rem] p-2.5 sm:p-3 shorts-frame-glow">
-                    <!-- Top Header inside Phone Frame -->
-                    <div class="flex items-center justify-between px-3 py-2 mb-2 bg-obsidian/90 rounded-2xl border border-slate-800">
+            <!-- Horizontal Video Player Container (16:9) -->
+            <div class="max-w-4xl mx-auto mb-9">
+                <div class="bg-cardDark border-2 border-emerald-500/40 rounded-3xl p-2.5 sm:p-4 video-frame-glow">
+                    <!-- Top Header inside Video Frame -->
+                    <div class="flex items-center justify-between px-3 py-2 mb-2.5 bg-obsidian/90 rounded-2xl border border-slate-800">
                         <div class="flex items-center gap-2 text-[11px] sm:text-xs font-bold text-amber-400">
                             <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
                             <span>ASSISTA AGORA NA PRÁTICA</span>
@@ -135,11 +135,11 @@
                         </span>
                     </div>
 
-                    <!-- Responsive 9:16 YouTube Shorts Embed -->
-                    <div class="relative w-full aspect-[9/16] rounded-[1.4rem] overflow-hidden bg-black border border-slate-800 shadow-inner">
+                    <!-- Responsive 16:9 YouTube Embed -->
+                    <div class="relative w-full aspect-video rounded-2xl overflow-hidden bg-black border border-slate-800 shadow-inner">
                         <iframe 
-                            class="w-full h-full object-cover"
-                            src="https://www.youtube.com/embed/FQjEsrDLzGQ?rel=0&modestbranding=1&playsinline=1"
+                            class="w-full h-full"
+                            src="https://www.youtube.com/embed/XPQQDZFi5L8?rel=0&modestbranding=1&playsinline=1"
                             title="Demonstração Oficial Stark AI - WhatsApp no Automático 24h"
                             frameborder="0"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -613,4 +613,3 @@
     </script>
 </body>
 </html>
-
